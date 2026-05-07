@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>registro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="registro container">
+        <h1>Crear cuenta</h1>
+        
+        <form onsubmit="return validarregistro()">
+            <!-- Campo para nombre completo -->
+            <div class="username">
+                <input type="text" id="nombre" required>
+                <label>Nombre completo</label>
+            </div>
+            
+            <!-- Campo para correo electrónico -->
+            <div class="username">
+                <input type="email" id="correo" required>
+                <label>Correo electrónico</label>
+            </div>
+            
+            <!-- Campo para usuario -->
+            <div class="username">
+                <input type="text" id="usuario" required>
+                <label>Usuario</label>
+            </div>
+            
+            <!-- Campo para contraseña -->
+            <div class="username">
+                <input type="password" id="password" required>
+                <label>Contraseña</label>
+            </div>
+            
+            <!-- Campo para teléfono -->
+            <div class="username">
+                <input type="tel" id="telefono" required>
+                <label>Teléfono</label>
+            </div>
+
+            <button type="submit">Crear cuenta</button>
+        </form>
+        <div class="registarse">
+            <a href="LOGIN.html">Volver al login</a>
+        </div>
+    </div>
+
+    <script src="scrip.js"></script>
+</body>
+</html>

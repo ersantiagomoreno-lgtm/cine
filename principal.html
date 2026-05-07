@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inicio - cineflix</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="scrip.js"></script>
+</head>
+
+<body onload="bienvenida(); cargarPeliculas();">
+    <header>
+        
+  <h1>BIENVENIDO A CINEFLIX</h1>
+
+        <nav>
+          
+            <a href="#">Inicio</a>
+            <a href="#">Películas</a>
+            <a href="#">Series</a>
+            <a href="login.html">cerrar seision</a>
+
+        </nav>
+    </header>
+    <h2>Cartelera</h2>
+    <div class ="buscador">
+        <input type="text" id="c" placeholder="Buscar película o serie">
+        <button onclick="buscarPelicula()">Buscar</button>
+    </div>
+    <div class="catalogo" id = "catalogo"></div> 
+       
+     <div id="infoPelicula"></div>
+
+       
+
+
+</body>
+
+</html>
